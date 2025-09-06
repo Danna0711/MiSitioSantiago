@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestros Recuerdos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: #ffe6f0;
+    }
+    .corazon {
+  position: absolute;
+  top: -20px; /* empieza justo por encima de la página */
+  font-size: 2rem;
+  animation: caer 8s linear forwards;
+  color: #ff4d6d;
+  pointer-events: none; /* para que no molesten al hacer clic */
+}
+
+@keyframes caer {
+  0% {
+    transform: translateY(0); 
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh); /* cae más allá del final de la pantalla */
+    opacity: 0;
+  }
+}
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen">
+
+  <h1 class="text-3xl font-bold text-pink-700 my-6">Nuestros Recuerdos 💕</h1>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+    <img src="foto1.jpg" alt="Recuerdo 1" class="rounded-2xl shadow-lg hover:scale-105 transition">
+    <img src="foto2.jpg" alt="Recuerdo 2" class="rounded-2xl shadow-lg hover:scale-105 transition">
+    <img src="foto3.jpg" alt="Recuerdo 3" class="rounded-2xl shadow-lg hover:scale-105 transition">
+
+<!-- Texto Opción 4 -->
+  <section class="py-12 px-6 bg-gradient-to-r from-pink-100 to-pink-200">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-2xl font-bold text-pink-600 mb-4">Agradecimiento sincero</h2>
+      <p class="text-lg leading-relaxed">
+        Santiago, no sé qué hice para merecer a alguien como tú. Cada día a tu lado es una bendición. 
+        Gracias por tu amor, por tu paciencia, por tu risa y por ser mi compañero de vida. 
+        Me haces una persona increíblemente feliz y estoy muy agradecida de tenerte en mi vida. 
+        Te amo con todo mi corazón.
+      </p>
+    </div>
+  </section>
+
+    <img src="foto4.jpg" alt="Recuerdo 4" class="rounded-2xl shadow-lg hover:scale-105 transition">
+    <img src="foto5.jpg" alt="Recuerdo 5" class="rounded-2xl shadow-lg hover:scale-105 transition">
+    <img src="foto6.jpg" alt="Recuerdo 6" class="rounded-2xl shadow-lg hover:scale-105 transition">
+
+
+
+<!-- Texto Opción 5 -->
+  <section class="py-12 px-6 bg-gradient-to-r from-pink-100 to-pink-200">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-2xl font-bold text-pink-600 mb-4">El resumen de nuestra relación</h2>
+      <p class="text-lg leading-relaxed">
+        Mi amor, verte me recuerda todos los lugares a los que hemos ido y todo lo que hemos vivido:Los restaurantes que hemos visitado 	juntos, los conciertos a los que hemos ido, las brisas del Llano, la magia del mar de San Andrés y las tardes en Cartagena. 
+        Pero lo que más atesoro son los momentos tranquilos a tu lado, en casa, solo los dos. 
+        Gracias por ser mi compañero de viaje, en la vida y en el amor. 
+        Te amo, mi Santiago.
+      </p>
+    </div>
+  </section>
+
+    <img src="foto7.jpg" alt="Recuerdo 7" class="rounded-2xl shadow-lg hover:scale-105 transition">
+    <img src="foto8.jpg" alt="Recuerdo 8" class="rounded-2xl shadow-lg hover:scale-105 transition">
+    <img src="foto9.jpg" alt="Recuerdo 9" class="rounded-2xl shadow-lg hover:scale-105 transition">
+    <img src="foto10.jpg" alt="Recuerdo 10" class="rounded-2xl shadow-lg hover:scale-105 transition">
+
+
+
+
+      </div>
+
+  <script>
+    function crearCorazon() {
+      const corazon = document.createElement("div");
+      corazon.classList.add("corazon");
+      corazon.innerHTML = "❤";
+      corazon.style.left = Math.random() * window.innerWidth + "px";
+      document.body.appendChild(corazon);
+
+      setTimeout(() => {
+        corazon.remove();
+      }, 6000);
+    }
+
+    setInterval(crearCorazon, 800);
+  </script>
+</body>
+</html>
